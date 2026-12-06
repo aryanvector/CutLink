@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --cutlink-bg: #090A10;
+  --cutlink-surface: #12141D;
+  --cutlink-elevated: #191C27;
+  --cutlink-input: #0E1018;
+  --cutlink-border: #292D3B;
+  --cutlink-blue: #2F6BFF;
+  --cutlink-orange: #FF7A1A;
+  --cutlink-text: #F5F6FA;
+  --cutlink-muted: #9298A8;
+  color-scheme: dark;
+}
+
+@layer base {
+  body {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--cutlink-bg);
+    color: var(--cutlink-text);
+  }
+}
+
+.cutlink-ambient {
+  background-image:
+    radial-gradient(600px circle at 12% 18%, rgba(47, 107, 255, 0.14), transparent 60%),
+    radial-gradient(520px circle at 92% 48%, rgba(255, 122, 26, 0.11), transparent 60%);
+}
